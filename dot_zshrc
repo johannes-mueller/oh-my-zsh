@@ -75,6 +75,7 @@ plugins=(
   cp
   dirhistory
   fzf
+  git
   git-prompt
   ng
   npm
